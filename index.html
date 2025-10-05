@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Profil Gandhi</title>
+
+  <!-- bootstrap css 5.3 via cdn -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <!-- bootstrap js bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+
+<!-- d-flex + flex-column + min-vh-100 biar footer tetap di bawah saat konten ppendek -->
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- header: navbar responsif; collapse jadi hamburger di layar kecil -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+      <!-- brand situs -->
+      <a class="navbar-brand fw-semibold" href="#">Profil Gandhi</a>
+
+      <!-- tombol toggle untuk membuka/menutup menu pada mobile -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+              aria-controls="navbarNav" aria-expanded="false" aria-label="toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- area menu yang dapat collapse -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <!-- ms-auto untuk mendorong menu ke kanan -->
+        <ul class="navbar-nav ms-auto">
+          <!-- nav-link menuju anchor di halaman agar demo terlihat hidup -->
+          <li class="nav-item"><a class="nav-link active" href="#profil">Profil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sosial">Media Sosial</a></li>
+          <li class="nav-item"><a class="nav-link" href="#hobi">Hobi</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- konten utama container memberi gutter horizontal my-5 beri jarak vertikal -->
+  <main class="container my-5 flex-grow-1">
+    <!-- row g-4 menambah jarak antar kolom; col-md-6 = dua kolom mulai breakpoint md -->
+    <div class="row g-4">
+
+      <!-- kolom kiri: profil + media sosial -->
+      <section id="profil" class="col-md-6">
+        <!-- h2 dengan ukuran visual h3 agar hierarki rapi namun tetap semantik -->
+        <h2 class="h3 mb-3">Profil Diri</h2>
+
+        <!-- paragraf diberi mb-3 untuk ritme baca yang nyaman -->
+        <p class="mb-3">
+          Halo! Saya Gandhi Suastika. Saya sangat tertarik pada perkembangan teknologi di era digital ini.
+          Minat utama saya adalah pada bidang Cybersecurity, Digital Forensic, dan Cloud Computing. Saat ini saya
+          menempuh pendidikan di Telkom University Surabaya dan terus berupaya berkembang serta berkontribusi di industri teknologi.
+        </p>
+
+        <!-- subjudul media sosial; id dipakai oleh link navbar -->
+        <h3 id="sosial" class="h5 mt-4 mb-2">Media Sosial</h3>
+
+        <!-- list-unstyled menghilangkan bullet; spacing tiap item via mb-1 -->
+        <ul class="list-unstyled">
+          <li class="mb-1"><a class="link-underline link-underline-opacity-0" href="https://www.linkedin.com/in/gandhi-suastika-418218280/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li class="mb-1"><a class="link-underline link-underline-opacity-0" href="https://www.instagram.com/gandiwahyuu/" target="_blank" rel="noopener">Instagram</a></li>
+          <li class="mb-1"><a class="link-underline link-underline-opacity-0" href="https://github.com/Gandeeee" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </section>
+
+      <!-- kolom kanan: hobi + gambar -->
+      <section id="hobi" class="col-md-6">
+        <h2 class="h3 mb-3">Hobi Saya</h2>
+        <p class="mb-3">
+          Salah satu hobi saya adalah belajar bahasa asing secara mandiri. Kemampuan bahasa dapat membuka peluang kolaborasi
+          dan jejaring global di bidang teknologi.
+        </p>
+
+        <!-- img-fluid membuat gambar responsif; rounded + shadow-sm untuk estetika ringan -->
+        <img
+          src="https://images.pexels.com/photos/4145195/pexels-photo-4145195.jpeg"
+          alt="Ilustrasi belajar bahasa"
+          class="img-fluid rounded shadow-sm">
+      </section>
+
+    </div>
+  </main>
+
+  <!-- footer: bg-light untuk kontras lembut, text-center merapikan teks, mt-auto dorongg bawah -->
+  <footer class="bg-light text-center py-4 mt-auto">
+    <div class="container">
+      <p class="mb-0">&copy; 2024 Gandhi Suastika · Web Programming Praktikum Modul 4 Bootstrap</p>
+    </div>
+  </footer>
+
+</body>
+</html>
